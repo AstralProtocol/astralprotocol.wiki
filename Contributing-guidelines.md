@@ -12,8 +12,8 @@ We encourage you to:
 
 > 💡 Do not worry about conventions, we'll be happy to amend any format, and happy to see other conventions.
 
-We are using a simple [github flow](https://githubflow.github.io/) with no develop branch (atm). `main` <- `feature-branch`
-[PR format](https://flank.github.io/flank/pr_titles/): `<type>([optional scope]): <description>`
+- We are using a simple [github flow](https://githubflow.github.io/) with no develop branch (atm). `main` <- `feature-branch`
+- [PR format](https://flank.github.io/flank/pr_titles/): `<type>([optional scope]): <description>`
 
 ## 🏗️ Project structure
 
